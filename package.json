@@ -1,0 +1,12 @@
+{
+  "name": "crate-quest-sokoban",
+  "version": "1.0.0",
+  "description": "Sokoban puzzle game with a 10-level campaign, daily & procedurally generated puzzles, in-browser solver hints, level editor and replay-verified leaderboards (HTML5 Canvas + Node.js/Express)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js", "test": "node --test test/*.test.js" },
+  "keywords": ["sokoban", "puzzle", "game", "canvas", "solver", "procedural", "express"],
+  "author": "Raximjon Raximov",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^4.19.2" }
+}
